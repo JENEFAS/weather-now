@@ -86,4 +86,15 @@ GitHub: https://github.com/JENEFAS
 
 ---
 
+---
+
+## 📸 Application Preview
+
+### Weather Now – Desktop Dashboard
+
+![Weather Now Dashboard](screenshots/weather-now-dashboard.png)
+
+The application provides real-time weather conditions, temperature, humidity, wind speed, sunset information, and a five-day weather forecast.
+
+
 ⭐ If you find this project interesting, consider giving it a star!
