@@ -1,5 +1,9 @@
 # 🌦️ Weather Now
 
+<p align="center">
+  <img src="weather_icon.png" alt="Weather Now App Icon" width="140">
+</p>
+
 A desktop weather application built using Python and Tkinter that provides real-time weather information and a five-day forecast through the Open-Meteo API.
 
 ## ✨ Features
