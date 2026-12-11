@@ -37,7 +37,7 @@ Requires Python 3.9 or newer.
 
 ```bash
 git clone https://github.com/JENEFAS/weather-now.git
-cd <repo-name>
+cd weather-now
 pip install -r requirements.txt
 python weather_gui.py
 ```
