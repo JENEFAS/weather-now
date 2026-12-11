@@ -36,7 +36,7 @@ Grab `Weather Now.exe` from the [Releases](../../releases) page and run it. No P
 Requires Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
+git clone https://github.com/JENEFAS/weather-now.git
 cd <repo-name>
 pip install -r requirements.txt
 python weather_gui.py
